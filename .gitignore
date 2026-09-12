@@ -20,3 +20,16 @@ venv/
 
 # Generated files
 graph.png
+
+# --- migracion a GitHub: seguridad y ruido ---
+.env.*
+!.env.example
+node_modules/
+*.pyc
+.DS_Store
+Thumbs.db
+*.pem
+*.key
+id_rsa*
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
